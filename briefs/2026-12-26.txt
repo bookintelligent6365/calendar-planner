@@ -1,0 +1,15 @@
+🌅 Good Morning! วันเสาร์ ที่ 26 ธันวาคม 2569
+ฉันคือ Johny เลขาส่วนตัวของคุณ 🎯
+
+📅 ตารางวันนี้
+• 05:00 - ฝึกภาษาอังกฤษ 15 นาที (สิ้นสุด 05:15)
+• 06:00 - Protect role boundaries (สิ้นสุด 06:05)
+• 09:30 - ออกไปดูดวงกับอาจารย์ (สิ้นสุด 10:30)
+• 13:00 - 🗓️ วางแผนสัปดาห์ถัดไป (Johny Planning) (สิ้นสุด 14:00)
+
+🎬 แผน Digital Asset วันนี้ (จาก Notion)
+• เช้า 06:00-12:00: จัดโครงสร้างชีต 4 ส่วน (Setup / Raw Data / Calculation / Dashboard) สำหรับ Dashboard รายรับ-รายจ่าย + Filter วัน/เดือน/ปี (เว้นช่วง 09:30-10:30 ไปดูดวง)
+• คืน 21:00-23:00: ลงมือสร้าง Dashboard รายรับ-รายจ่าย ด้วย Drop-down + SUMIFS/FILTER และออกแบบ UI ให้เป็นมืออาชีพ (ออกแบบและสอน Google Sheet Dashboard)
+
+💡 Quote ประจำวัน
+"Happiness is a choice you make and a skill you develop."
